@@ -1,12 +1,12 @@
 These instructions are for Theater Staff employees (House Staff, Assistant House Managers, Box Office, and Concessions Staff) who intend to open a cash drawer for their assigned shift.
 
-Rules for PCI Compliance:
-Each employee must select their POS and set up correctly for sales. Once a cash drawer is established under your login, it is yours for the duration of the shift. 
-No employee may perform a transaction under another user's login, ever.
-No employee may permit another employee to perform a transaction on their drawer/login.
-A supervisor may give verbal training/guidance/corrections, but the employee who is logged in must complete the transaction.
-If an employee takes a meal break, and another user will be covering their post, the employee's drawer must be secured during their break. 
-Each employee is responsible for the accurate reconciliation of their cash drawers. Calculations must be shown, and differences must be explained. 
+**Rules for PCI Compliance:**
+* Each employee must select their POS and set up correctly for sales. Once a cash drawer is established under your login, it is yours for the duration of the shift. 
+* No employee may perform a transaction under another user's login, ever.
+* No employee may permit another employee to perform a transaction on their drawer/login.
+* A supervisor may give verbal training/guidance/corrections, but the employee who is logged in must complete the transaction.
+* If an employee takes a meal break, and another user will be covering their post, the employee's drawer must be secured during their break. 
+* Each employee is responsible for the accurate reconciliation of their cash drawers. Calculations must be shown, and differences must be explained. 
 
 Opening a cash drawer for your shift:
 Log into Tessitura on your POS
