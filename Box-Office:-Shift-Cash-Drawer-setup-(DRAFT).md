@@ -29,9 +29,4 @@ Print batch report (?)
 Move to secure location to count
 
 
-HOUSE MANAGERS: See "Batch Administration" Quick Guide: http://www.tessituranetwork.com/PDFs_v12/Batch_Administration.pdf
-
-
-
-
-
+HOUSE MANAGERS: Make sure all daily sales batches from the theater are closed. Only Dan Pallotti will be posting batches to the General Ledger.
