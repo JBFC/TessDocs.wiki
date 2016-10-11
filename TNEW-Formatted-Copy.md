@@ -23,6 +23,5 @@ The entire alert block will link to the Login page. On a successful login, the u
 	<i class="fa fa-2x fa-exclamation-triangle"></i>&nbsp;
 	<span class="h4">This event is available for Priority Purchase members only! <a href="href="https://shop.burnsfilmcenter.org/account/login.aspx?returnUrl=[INSERT TNEW TARGET URL HERE]">Click here to log in!</a></span>
     <span class="h5">Want first access to all the hottest events? <a href="#">Check out our memberships</a> with Priority Purchase, and you'll never miss out!</span>
-
 </div>
 ````
