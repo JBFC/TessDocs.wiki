@@ -1,4 +1,4 @@
-## Event Package Alert
+## :white_check_mark: Event Package Alert
 The entire alert block will link to the Package page.
 ````
 <a href="http://shop.burnsfilmcenter.org/single/SelectSeating.aspx?p=[INSERT PACKAGE ID HERE]" class="alert alert-danger" style="display: block;">
@@ -7,7 +7,7 @@ The entire alert block will link to the Package page.
 </a>
 ````
 
-## Priority Purchase Alert (no upsell)
+## :x: Priority Purchase Alert (no upsell)
 The entire alert block will link to the Login page. On a successful login, the user will be redirected back to the current Select Seating page (or whatever page is inserted after "returnUrl=" in the link.
 ````
 <a href="https://shop.burnsfilmcenter.org/account/login.aspx?returnUrl=[INSERT TNEW TARGET URL HERE]" class="alert alert-danger" style="display: block;">
@@ -16,7 +16,7 @@ The entire alert block will link to the Login page. On a successful login, the u
 </a>
 ````
 
-## Priority Purchase Alert (with upsell)
+## :x: Priority Purchase Alert (with upsell)
 The entire alert block will link to the Login page. On a successful login, the user will be redirected back to the current Select Seating page (or whatever page is inserted after "returnUrl=" in the link.
 ````
 <div class="alert alert-danger">
